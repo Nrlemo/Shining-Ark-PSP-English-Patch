@@ -23,6 +23,7 @@ An English fan patch for **Shining Ark** (シャイニング・アーク, NPJH-5
 - **Story, EX chapter and side events**, plus town and battle messages: about 17,800 lines, translated from the Japanese script.
 - **Menus and data:** items, weapons, accessories, bread, ingredients, materials, Force Songs, personalities, quests, character profiles, tutorials and system messages.
 - **Textures:** 394 images with Japanese text redrawn in English, including chapter and quest cards, victory and defeat conditions, menu labels, location names, song titles, the prologue, shop signs and tutorial pictures.
+- **Startup:** a dedication screen replaces the legal notice.
 - **Video:** English subtitles on the final video. Japanese voices are unchanged.
 - **Layout:** tighter Latin letter spacing, and labels and names adjusted to fit their boxes.
 
@@ -49,8 +50,8 @@ You need **your own copy** of the Japanese game. No game image or game data is d
 | File | MD5 | Size |
 |---|---|---|
 | Japanese ISO (NPJH-50717), required base, matches redump | `976f8e7916d6488bfb93ca545ffe1e91` | 1,627,127,808 B |
-| `ShiningArk_PSP_EN_rc1.xdelta` | `e894a8864842dc2b32b5ec7c59ae55df` | 58,947,887 B |
-| Patched ISO (result), v1.0-rc1 | `61028a0656760668abcf79ed411c0f76` | 1,678,817,280 B |
+| `ShiningArk_PSP_EN_rc1.xdelta` | `19d9f07b44e562c76d30b0178e5e8f1d` | 59,016,574 B |
+| Patched ISO (result), v1.0-rc1 | `5ac2b5b97cdf728cd3b77cf92b898f2e` | 1,678,886,912 B |
 
 **2. Download** the `.xdelta` file from the [Releases page](https://github.com/Nrlemo/Shining-Ark-PSP-English-Patch/releases).
 
@@ -128,7 +129,9 @@ Please [open an issue](https://github.com/Nrlemo/Shining-Ark-PSP-English-Patch/i
 
 ## Dedication
 
-Dedicated to [retrogametalk.com](https://retrogametalk.com), its maintainers and users.
+The startup screen of the patch is dedicated to **Tony Taka**, the character designer of the game.
+
+This project is also dedicated to [retrogametalk.com](https://retrogametalk.com), its maintainers and users.
 
 ## Credits and rights
 
