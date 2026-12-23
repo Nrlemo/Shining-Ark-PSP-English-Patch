@@ -50,8 +50,8 @@ You need **your own copy** of the Japanese game. No game image or game data is d
 | File | MD5 | Size |
 |---|---|---|
 | Japanese ISO (NPJH-50717), required base, matches redump | `976f8e7916d6488bfb93ca545ffe1e91` | 1,627,127,808 B |
-| `ShiningArk_PSP_EN_rc1.xdelta` | `19d9f07b44e562c76d30b0178e5e8f1d` | 59,016,574 B |
-| Patched ISO (result), v1.0-rc1 | `5ac2b5b97cdf728cd3b77cf92b898f2e` | 1,678,886,912 B |
+| `ShiningArk_PSP_EN_rc1.xdelta` | `04c87293a1d4ef63c52ed52aa45ec102` | 59,016,573 B |
+| Patched ISO (result), v1.0-rc1 | `80fc4d9e93c2f782f78236722f140e23` | 1,678,886,912 B |
 
 **2. Download** the `.xdelta` file from the [Releases page](https://github.com/Nrlemo/Shining-Ark-PSP-English-Patch/releases).
 
