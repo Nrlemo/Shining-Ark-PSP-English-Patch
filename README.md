@@ -3,7 +3,7 @@
 ![Platform: PSP](https://img.shields.io/badge/platform-PSP-555555)
 ![Translation: Japanese to English](https://img.shields.io/badge/translation-Japanese%20%E2%86%92%20English-blue)
 ![Status: release candidate](https://img.shields.io/badge/status-release%20candidate%20(testers%20wanted)-orange)
-[![Release: v1.0-rc1](https://img.shields.io/badge/release-v1.0--rc1-yellow)](https://github.com/Nrlemo/Shining-Ark-PSP-English-Patch/releases)
+[![Release: v1.01-rc1](https://img.shields.io/badge/release-v1.01--rc1-yellow)](https://github.com/Nrlemo/Shining-Ark-PSP-English-Patch/releases)
 [![Total downloads](https://img.shields.io/github/downloads/Nrlemo/Shining-Ark-PSP-English-Patch/total?label=total%20downloads&cacheSeconds=300)](https://github.com/Nrlemo/Shining-Ark-PSP-English-Patch/releases)
 [![Open issues](https://img.shields.io/github/issues/Nrlemo/Shining-Ark-PSP-English-Patch?label=issues)](https://github.com/Nrlemo/Shining-Ark-PSP-English-Patch/issues)
 
@@ -16,7 +16,7 @@ An English fan patch for **Shining Ark** (シャイニング・アーク, NPJH-5
 
 **Download:** [Releases](https://github.com/Nrlemo/Shining-Ark-PSP-English-Patch/releases)
 
-> 🧪 **v1.0-rc1 is a release candidate: testers wanted!** It still needs more testing before 1.0. If you play it, please [report what you find](https://github.com/Nrlemo/Shining-Ark-PSP-English-Patch/issues). Reports from real hardware (PSP with custom firmware, Vita with Adrenaline) are especially welcome, since development has been done on PPSSPP.
+> 🧪 **v1.01-rc1 is a release candidate: testers wanted!** It still needs more testing before 1.0. If you play it, please [report what you find](https://github.com/Nrlemo/Shining-Ark-PSP-English-Patch/issues). Reports from real hardware (PSP with custom firmware, Vita with Adrenaline) are especially welcome, since development has been done on PPSSPP.
 
 ## What is translated
 
@@ -50,8 +50,8 @@ You need **your own copy** of the Japanese game. No game image or game data is d
 | File | MD5 | Size |
 |---|---|---|
 | Japanese ISO (NPJH-50717), required base, matches redump | `976f8e7916d6488bfb93ca545ffe1e91` | 1,627,127,808 B |
-| `ShiningArk_PSP_EN_rc1.xdelta` | `04c87293a1d4ef63c52ed52aa45ec102` | 59,016,573 B |
-| Patched ISO (result), v1.0-rc1 | `80fc4d9e93c2f782f78236722f140e23` | 1,678,886,912 B |
+| `ShiningArk_PSP_EN_v1.01-rc1.xdelta` | `dfd0cea80a107ea493028b1e97556f61` | 59,016,573 B |
+| Patched ISO (result), v1.01-rc1 | `82e280c0c461d2920100a6e4ec5727b5` | 1,678,886,912 B |
 
 **2. Download** the `.xdelta` file from the [Releases page](https://github.com/Nrlemo/Shining-Ark-PSP-English-Patch/releases).
 
@@ -61,7 +61,7 @@ You need **your own copy** of the Japanese game. No game image or game data is d
 - **Command line:**
 
 ```sh
-xdelta3 -d -s "Shining Ark (Japan).iso" ShiningArk_PSP_EN_rc1.xdelta "Shining Ark (English).iso"
+xdelta3 -d -s "Shining Ark (Japan).iso" ShiningArk_PSP_EN_v1.01-rc1.xdelta "Shining Ark (English).iso"
 ```
 
 Your original ISO is never modified. You can check any file with `scripts/verify_md5.sh <file> <md5>`.

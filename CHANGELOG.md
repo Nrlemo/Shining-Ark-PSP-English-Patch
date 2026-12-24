@@ -1,5 +1,9 @@
 # Changelog
 
+## v1.01-rc1
+
+- Fixed two prologue lines where Shannon said "She's right" about Zynga and Fried.
+
 ## v1.0-rc1
 
 - First release candidate.
